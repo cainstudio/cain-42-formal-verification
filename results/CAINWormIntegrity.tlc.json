@@ -1,0 +1,49 @@
+{
+  "module": "CAINWormIntegrity",
+  "checked_at": "2026-09-23T20:36:55.644083+00:00",
+  "status": "MODEL_CHECKED_EXHAUSTIVE_NO_ERROR",
+  "scope": "Properties of the bounded TLA+ model (see .cfg bounds). Not a proof about the Python code.",
+  "spec_sha256": "a96fb5762dea55492a96dfb00b66dfc529ca8c8a97622800fb8f0d3f7653de18",
+  "cfg_sha256": "7f4d822edb4a2878db3211083a8d77c03379e498cf90e4e15514962835b1e31d",
+  "tla2tools_sha256": "db131ddb48e7004d823bef4493df7b35694babe37505b9d9fa5685e7a331f1f1",
+  "properties": [
+    "TypeOK",
+    "MonotonicSequenceIntegrity",
+    "NoSelfAuthoring",
+    "FailClosedZeroTrustRiskCeiling",
+    "SeqMatchesLength",
+    "AppendOnlyIntegrity"
+  ],
+  "result": {
+    "completed_no_error": true,
+    "states_generated": 211779,
+    "distinct_states": 21978,
+    "states_left_on_queue": 0,
+    "depth": 9,
+    "violated": [],
+    "tlc_version": "2026.09.12.025210"
+  },
+  "mutation_checks": {
+    "remove_no_self_authoring_guard": {
+      "expected_violation": "NoSelfAuthoring",
+      "violated": [
+        "NoSelfAuthoring"
+      ],
+      "caught": true
+    },
+    "remove_risk_ceiling_guard": {
+      "expected_violation": "FailClosedZeroTrustRiskCeiling",
+      "violated": [
+        "FailClosedZeroTrustRiskCeiling"
+      ],
+      "caught": true
+    },
+    "add_entry_rewrite_action": {
+      "expected_violation": "AppendOnlyIntegrity",
+      "violated": [
+        "AppendOnlyIntegrity"
+      ],
+      "caught": true
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "module": "CAINDistributedTrust",
+  "checked_at": "2026-09-23T21:23:39.761272+00:00",
+  "status": "INCOMPLETE_NO_VIOLATION_IN_EXPLORED_STATES",
+  "is_proof": false,
+  "budget_seconds": 900,
+  "elapsed_seconds": 900.8,
+  "workers": 1,
+  "states_generated": 47169185,
+  "distinct_states": 2390324,
+  "states_left_on_queue": 2375729,
+  "violated": [],
+  "tlc_version": "2026.09.12.025210",
+  "spec_sha256": "54f52d766e00bea87fce789163c23a0404b8b7cf84196e6ee1a7456e6277e751",
+  "cfg_sha256": "6f38be37dcf9b5fd647a1a55fd33307ddb5d3189c7cd12e6db02d39cb0f89163",
+  "tail": [
+    "Progress(4) at 2026-09-23 21:17:45: 33,763,437 states generated (2,252,380 s/min), 1,787,444 distinct states found (101,187 ds/min), 1,776,997 states left on queue.",
+    "Progress(4) at 2026-09-23 21:18:46: 35,048,561 states generated (1,285,124 s/min), 1,845,021 distinct states found (57,577 ds/min), 1,834,176 states left on queue.",
+    "Progress(4) at 2026-09-23 21:19:46: 38,542,147 states generated (3,493,586 s/min), 2,008,354 distinct states found (163,333 ds/min), 1,996,462 states left on queue.",
+    "Progress(4) at 2026-09-23 21:20:46: 43,325,819 states generated (4,783,672 s/min), 2,223,340 distinct states found (214,986 ds/min), 2,209,940 states left on queue.",
+    "Progress(4) at 2026-09-23 21:21:46: 45,195,436 states generated (1,869,617 s/min), 2,306,428 distinct states found (83,088 ds/min), 2,292,559 states left on queue.",
+    "Progress(4) at 2026-09-23 21:22:47: 47,169,185 states generated (1,973,749 s/min), 2,390,324 distinct states found (83,896 ds/min), 2,375,729 states left on queue."
+  ]
+}
